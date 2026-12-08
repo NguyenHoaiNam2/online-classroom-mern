@@ -1,0 +1,32 @@
+# Dependencies
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# Environment files
+.env
+.env.local
+client/.env
+server/.env
+
+# Build output
+client/dist/
+
+# Uploaded files (keep directory placeholders)
+server/uploads/*
+!server/uploads/materials/
+!server/uploads/submissions/
+server/uploads/materials/*
+!server/uploads/materials/.gitkeep
+server/uploads/submissions/*
+!server/uploads/submissions/.gitkeep
+
+# OS / Logs
+.DS_Store
+Thumbs.db
+*.log
+
+# Python / E2E Test artifacts
+__pycache__/
+*.pyc
+.seed_state*.json
